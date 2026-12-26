@@ -1,0 +1,8 @@
+# Ignore database configuration
+config.php
+
+# Ignore uploaded files
+uploads/*
+
+# Keep uploads folder
+!uploads/.gitkeep
